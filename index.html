@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Travel Experiences</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Pacifico&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="logo">
+                <i class="fa-solid fa-earth-asia"></i>
+                <span>Justway</span>
+            </div>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#" class="active">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#experiences">Experiences</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#" class="register">Register</a>
+            </nav>
+
+            <div class="toggle-btn" id="toggleBtn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-left">
+            <div class="sub">Choose your destination</div>
+            <h1>Let's Travel!</h1>
+            <p> Let's embark on a global journey and create unforgettable memories.</p>
+
+            <div class="hero-buttons">
+                <a href="#" class="btn-main">Find Out More</a>
+                <a href="#" class="btn-play"><span>▶</span>Watch Demo</a>
+            </div>
+
+            <div class="destinations">
+                <div class="dest"><img src="images/s1.jpg" alt=""></div>
+                <div class="dest"><img src="images/main.jpg" alt=""></div>
+                <div class="dest"><img src="images/g.jpg" alt=""></div>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="slanted-wrap">
+                <div class="slanted wide">
+                    <img src="images/k1.jpg" alt="">
+                </div>
+                <div class="slanted thin two">
+                    <img src="images/k2.jpg" alt="">
+                </div>
+                <div class="slanted thin three">
+                    <img src="images/k3.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="slider-arrows">
+                <div class="arrow" id="prev">←</div>
+                <div class="arrow active" id="next">→</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="destinations-section section-padding fade-in">
+        <div class="container">
+            <div class="section-title">
+                <div class="sub">Explore the world</div>
+                <h2>Popular Destinations</h2>
+            </div>
+
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <img src="images/bali.jpg" alt="Bali, Indonesia" class="destination-img">
+                    <div class="destination-content">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Experience the enchanting beauty of Bali with its pristine beaches, ancient temples, and lush
+                            rice terraces.</p>
+                        <div class="destination-price">
+                            <div class="price">$899<span>/person</span></div>
+                            <a href="#" class="destination-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <img src="images/umbrella-chair.jpg" alt="Swiss Alps" class="destination-img">
+                    <div class="destination-content">
+                        <h3>Swiss Alps</h3>
+                        <p>Explore the iconic white-washed buildings and stunning sunsets of this picturesque Greek
+                            island.</p>
+                        <div class="destination-price">
+                            <div class="price">$1299<span>/person</span></div>
+                            <a href="#" class="destination-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <img src="images/h.jpg" alt="Santorini, Greece" class="destination-img">
+                    <div class="destination-content">
+                        <h3>Santorini, Greece</h3>
+                        <p>Discover the majestic beauty of the Swiss Alps with breathtaking mountain views and charming
+                            villages.</p>
+                        <div class="destination-price">
+                            <div class="price">$1099<span>/person</span></div>
+                            <a href="#" class="destination-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <img src="images/v.jpg" alt="Kyoto, Japan" class="destination-img">
+                    <div class="destination-content">
+                        <h3>Kyoto, Japan</h3>
+                        <p>Immerse yourself in traditional Japanese culture with ancient temples and beautiful cherry
+                            blossoms.</p>
+                        <div class="destination-price">
+                            <div class="price">$1199<span>/person</span></div>
+                            <a href="#" class="destination-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding fade-in">
+        <div class="container">
+            <div class="section-title">
+                <div class="sub">Our Advantages</div>
+                <h2>Why Choose Us</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3>Award Winning Service</h3>
+                    <p>Access to exclusive destinations and unique experiences not available elsewhere.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3>Trusted by Thousands</h3>
+                    <p> Your safety is our priority with comprehensive insurance and 24/7 support during your travels.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-shield"></i>
+                    </div>
+                    <h3>safe & Secure</h3>
+                    <p>Over 50,000 satisfied customers have traveled with us to destinations across the globe.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-earth-americas"></i>
+                    </div>
+                    <h3>Global Destinations</h3>
+                    <p>Recognized globally for exceptional customer service and unforgettable travel experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="experiences-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <div class="sub">Unique Adventures</div>
+                <h2>Travel Experiences</h2>
+            </div>
+
+            <div class="experience-item fade-in">
+                <div class="experience-content">
+                    <h3>Luxury Safari Adventure</h3>
+                    <p>Experience the thrill of African wildlife in ultimate comfort. Our luxury safari packages include
+                        private
+                        game drives, five-star accommodations, and expert guides who will bring you face-to-face with
+                        the Big Five.</p>
+
+                    <div class="experience-features">
+                        <div class="experience-featur">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Private game drives with expert guides</span>
+                        </div>
+                        <div class="experience-featur">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Luxury tented camps and lodges</span>
+                        </div>
+                        <div class="experience-featur">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Gourmet dining under the African sky</span>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn-main" style="margin-top: 20px;">Explore Safari</a>
+                </div>
+
+                <div class="experience-img">
+                    <img src="images/crossroad-car-safari-scene.jpg" alt="">
+                </div>
+            </div>
+
+
+            <div class="experience-item reverse fade-in">
+                <div class="experience-content">
+                    <h3>Tropical Island Retreat</h3>
+                    <p>Escape to paradise with our exclusive island getaways. From overwater bungalows in the Maldives
+                        to private
+                        villas in Bali, we offer the ultimate tropical escape with personalized service and breathtaking
+                        views.</p>
+
+                    <div class="experience-features">
+                        <div class="experience-featur">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Private overwater bungalows and villas</span>
+                        </div>
+                        <div class="experience-featur">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Personalized island-hopping itineraries</span>
+                        </div>
+                        <div class="experience-featur">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Exclusive access to hidden beaches</span>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn-main" style="margin-top: 20px;">Explore Islands</a>
+                </div>
+
+                <div class="experience-img">
+                    <img src="images/Tropical.jpg" alt="Tropical Island">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section section-padding fade-in">
+        <div class="container">
+            <div class="section-title">
+                <div class="sub">Traveler Stories</div>
+                <h2>What Our Travelers Say</h2>
+            </div>
+
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <img src="images/ex1.avif" alt="" class="testimonial-img">
+                            <div class="testimonial-text">
+                                "Our safari trip with Pritvi was beyond incredible. The attention to detail, the
+                                knowledgeable guides,
+                                and the luxurious accommodations made it the trip of a lifetime. We'll definitely be
+                                traveling with them
+                                again!"
+                            </div>
+                            <div class="testimonial-author">Sarah Johnson</div>
+                            <div class="testimonial-location">New York, USA</div>
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <img src="images/ex1.avif" alt="" class="testimonial-img">
+                            <div class="testimonial-text">
+                                "The Japan cultural tour was meticulously planned and executed. We experienced authentic
+                                Japanese culture while enjoying modern comforts. The team at Pritvi made sure every
+                                detail was perfect."
+                            </div>
+                            <div class="testimonial-author">Michael Chen</div>
+                            <div class="testimonial-location">Toronto, Canada</div>
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <img src="images/ex3.jpeg" alt="" class="testimonial-img">
+                            <div class="testimonial-text">
+                                "Our honeymoon in the Maldives was absolutely magical. Pritvi arranged everything from
+                                the private transfers to the romantic dinners on the beach. It was worth every penny and
+                                more!"
+                            </div>
+                            <div class="testimonial-author">Emma Wilson</div>
+                            <div class="testimonial-location">London, UK</div>
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-nav">
+                    <button class="testimonial-arrow" id="testimonialPrev">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <div class="testimonial-dots" id="testimonialDots">
+                        <div class="testimonial-dot active"></div>
+                        <div class="testimonial-dot"></div>
+                        <div class="testimonial-dot"></div>
+                    </div>
+
+                    <button class="testimonial-arrow" id="testimonialNext">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section fade-in">
+        <div class="cta-content">
+            <h2>Ready for Your Next Adventure?</h2>
+            <p>Join Thousands of Travelers who have Discover the word thith Justway. let us create your perfect journey
+            </p>
+            <a href="#" class="cta-button">tart Planning Today</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col footer-about">
+                    <div class="logo" style="justify-content: flex-start; margin-bottom: 20px;">
+                        <i class="fa-solid fa-earth-asia"></i>
+                        <span>Justway</span>
+                    </div>
+                    <p>Creating unforgettable travel experiences since 2010. We specialize in luxury adventures,
+                        cultural
+                        immersion, and personalized journeys around the globe.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+
+                <div class="footer-col footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Destinations</a></li>
+                        <li><a href="#">Experiences</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col ">
+                    <h3>Quick Links</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div class="contact-text">123 Travel Street, Adventure City, AC 12345</div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div class="contact-text">+1 (555) 123-4567</div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div class="contact-text">info@Justway.com</div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <div class="contact-text">Mon - Fri: 9:00AM - 6:00 PM</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2028 Justway Travel. All right reserved. | Designed with <i class="fa-solid fa-heart"
+                        style="color: #ff7a18;"></i> for travelers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
